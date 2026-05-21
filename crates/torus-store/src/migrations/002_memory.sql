@@ -1,0 +1,1 @@
+-- No-op follow-up migration reserved for future schema changes.

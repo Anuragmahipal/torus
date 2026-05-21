@@ -1,0 +1,21 @@
+[package]
+name = "torus-core"
+description = "Core orchestration engine for Torus"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+torus-config = { path = "../torus-config" }
+torus-ai     = { path = "../torus-ai" }
+torus-store  = { path = "../torus-store" }
+
+tokio = { workspace = true }
+async-trait = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }

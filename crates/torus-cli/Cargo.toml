@@ -1,0 +1,36 @@
+[package]
+name = "torus-cli"
+description = "Torus — terminal AI developer assistant"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "torus"
+path = "src/main.rs"
+
+[dependencies]
+torus-config  = { path = "../torus-config" }
+torus-core    = { path = "../torus-core" }
+torus-ai      = { path = "../torus-ai" }
+torus-indexer = { path = "../torus-indexer" }
+torus-store   = { path = "../torus-store" }
+torus-git     = { path = "../torus-git" }
+torus-output  = { path = "../torus-output" }
+
+tokio = { workspace = true }
+tokio-stream = { workspace = true }
+async-trait = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+clap = { workspace = true }
+indicatif = { workspace = true }
+console = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+dirs = { workspace = true }
+regex = { workspace = true }

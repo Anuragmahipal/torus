@@ -1,0 +1,7 @@
+[package]
+name = "example-plugin"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+torus-plugin = { path = "../../crates/torus-plugin" }

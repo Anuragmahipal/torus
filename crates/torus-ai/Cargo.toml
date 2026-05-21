@@ -1,0 +1,20 @@
+[package]
+name = "torus-ai"
+description = "AI provider abstraction layer for Torus"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+torus-config = { path = "../torus-config" }
+
+tokio = { workspace = true }
+tokio-stream = { workspace = true }
+async-stream = { workspace = true }
+async-trait = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+reqwest = { workspace = true }

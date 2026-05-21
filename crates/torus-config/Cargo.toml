@@ -1,0 +1,16 @@
+[package]
+name = "torus-config"
+description = "Configuration resolution for Torus"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+toml = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+dirs = { workspace = true }
+once_cell = { workspace = true }

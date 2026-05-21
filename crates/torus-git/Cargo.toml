@@ -1,0 +1,11 @@
+[package]
+name = "torus-git"
+description = "Git integration helpers for Torus"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }

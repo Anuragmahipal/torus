@@ -1,0 +1,26 @@
+[package]
+name = "torus-indexer"
+description = "Codebase indexing and semantic search engine for Torus"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+torus-config = { path = "../torus-config" }
+torus-store  = { path = "../torus-store" }
+torus-core   = { path = "../torus-core" }
+
+tokio = { workspace = true }
+async-trait = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+walkdir = { workspace = true }
+ignore = { workspace = true }
+rayon = { workspace = true }
+sha2 = { workspace = true }
+hex = { workspace = true }
+chrono = { workspace = true }
+regex = { workspace = true }

@@ -1,0 +1,10 @@
+[package]
+name = "torus-plugin"
+description = "Plugin interfaces and registry for Torus"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+thiserror = { workspace = true }

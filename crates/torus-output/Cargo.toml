@@ -1,0 +1,10 @@
+[package]
+name = "torus-output"
+description = "Output formatting helpers for Torus"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
